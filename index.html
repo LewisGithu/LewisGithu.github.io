@@ -33,6 +33,7 @@
 							<ul class="links">
 								<li><a href="/">Home</a></li>
 								<li><a href="#services">Services</a></li>
+								<li><a href="#stock-dashboard">Stock Market Dashboard</a></li>
 								<li><a href="#crypto-live-dashboard">Crypto Live Dashboard</a></li>
 								<li><a href="#project-end-to-end">Youtube API call</a></li>
 								<li><a href="#project-cmc-api">Python</a></li>
@@ -87,7 +88,35 @@
 									</div>
 								</div>
 							</section>
+							
+							<!-- Pan-African & Global Stock Market Analytics Dashboard -->
+							<section id="stock-dashboard" class="wrapper spotlight style1">
+								<div class="inner">
+									<a href="https://whealthstockmarkettracker.streamlit.app/" target="_blank" class="image">
+										<img src="images/stocks.jpg" alt="Pan-African & Global Stock Market Analytics Dashboard" style="object-fit: cover; width: 100%; height: 100%;" />
+									</a>
+									<div class="content">
+										<h2 class="major">Pan-African &amp; Global Stock Market Analytics Dashboard</h2>
+										<p><strong>Problem:</strong> Investors tracking equities across African exchanges (Kenya's NSE, Nigeria's NGX, South Africa's JSE, Egypt's EGX, and Morocco's CSE) face fragmented market feeds, missing valuation multiples, and no unified tool to monitor multi-currency holdings alongside global stocks.</p>
+										<p><strong>Solution:</strong> Engineered a multi-source Python ingestion and normalization pipeline combining browser-impersonated web scraping (curl_cffi, BeautifulSoup4), JSON screener endpoints, yfinance, and live FX conversion into a unified Streamlit web app with zero-login browser persistence (localStorage + URL state) and interactive Plotly analytics.</p>
+										<p><strong>Tools:</strong> Python, Streamlit, Pandas, Plotly, BeautifulSoup4, curl_cffi, yfinance, ExchangeRate-API, Streamlit Cloud.</p>
+										<p><strong>Result:</strong> Delivered a live production dashboard covering <strong>14 African stock exchanges and 600+ global equities</strong>, featuring automated Graham value screening (P/E &times; P/B), click-to-inspect company fundamentals, weighted-average buy/sell portfolio tracking converted to KES in real time, and historical portfolio trend analytics.</p>
+									</div>
+								</div>
 
+								<div class="inner" style="display: block; padding-top: 0; text-align: left;">
+									<h3 class="major">Live Interactive Dashboard</h3>
+									<p>Switch between 14 African exchanges or Global Markets below, filter by sector or country, and test the multi-currency portfolio tracker directly on this page.</p>
+									<div style="border-radius: 10px; overflow: hidden; box-shadow: 0 6px 20px rgba(0,0,0,0.28); margin-bottom: 1.5em;">
+										<iframe src="https://whealthstockmarkettracker.streamlit.app/?embed=true" width="100%" height="820" style="border: none; display: block;"></iframe>
+									</div>
+									<ul class="actions">
+										<li><a href="https://whealthstockmarkettracker.streamlit.app/" target="_blank" class="button primary">Open Fullscreen App</a></li>
+										<li><a href="https://github.com/LewisGithu/StockMarketTracker" target="_blank" class="button">View Source Code</a></li>
+									</ul>
+								</div>
+							</section>
+						
 							<!-- One -->
 							<section id="project-cmc-api" class="wrapper spotlight style1">
 								<div class="inner" style="flex-wrap: wrap;">
